@@ -1,0 +1,19 @@
+# Revisiting Your Memory (EEG-AffectiveMemory dataset)
+
+Private-only BIDS raw EEG subset of the official EEG-AffectiveMemory release, pinned at https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. The upstream release states CC-BY-NC-4.0 and identifies 10 human participants.
+
+## Included scope
+
+This deposit converts every EDF file in the pinned release: 16 raw recordings from 9 participant labels. Header-measured duration is 0.716667 hours. Task key: `baseline` is the upstream `base` recording; `memoryrecall` is the upstream `task` autobiographical memory-recall recording.
+
+The numerical channels were decoded from the source EDF and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. Source EDF annotations are represented in `events.tsv`; no acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
+
+## Omitted scope
+
+The upstream `.easy`, `.nedf`, `.info`, preprocessed EEGLAB, normalized CSV, decoded matrices, participant-authored memory text, sketches/images, spreadsheet, and repository illustrations are not included. This prevents inclusion of redundant derivatives, unread native formats, or potentially identifying autobiographical material. The source describes 10 participants, but `sub-07` has no EDF files in the pinned release; `sub-04` and `sub-05` have baseline EDF only. Those labels/recordings are therefore outside this EDF-only subset. No participant crosswalk or demographics were added.
+
+## Source, licence, and ethics
+
+Source: https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. Dataset authors: Joonwoo Kwon, Heehwan Wang, Jinwoo Lee, Sooyoung Kim, Shinjae Yoo, Yuewei Lin, Jiook Cha. The release cites Kwon et al. (2025), *Revisiting Your Memory: Reconstruction of Affect-Contextualized Memory via EEG-guided Audiovisual Generation*.
+
+Licence: CC-BY-NC-4.0. This NEMAR copy is private-only because the licence is non-commercial. No ethics approval statement was copied into this deposit; `EthicsApprovals` is absent.

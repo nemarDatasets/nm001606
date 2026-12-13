@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset from the beginning of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Original EDF annotation text; meaning not documented upstream"
+  },
+  "value": {
+    "Description": "Original EDF annotation text"
+  },
+  "sample": {
+    "Description": "Zero-based sample at event onset"
+  }
+}

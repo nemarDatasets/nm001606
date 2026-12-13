@@ -1,0 +1,27 @@
+{
+  "Name": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Joonwoo Kwon",
+    "Heehwan Wang",
+    "Jinwoo Lee",
+    "Sooyoung Kim",
+    "Shinjae Yoo",
+    "Yuewei Lin",
+    "Jiook Cha"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d",
+      "Version": "ad9dd4e72bca91773894938e7ff37e7a79c79a1d"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://arxiv.org/abs/2412.05296",
+    "https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d"
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite Kwon et al. (2025), Revisiting Your Memory: Reconstruction of Affect-Contextualized Memory via EEG-guided Audiovisual Generation."
+}
