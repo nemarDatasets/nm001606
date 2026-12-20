@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
+  "description": "Raw EEG recordings from the EEG-AffectiveMemory release, collected during a baseline period and an autobiographical memory-recall task. The dataset has 16 BrainVision recordings from 9 participants, with 23 channels sampled at 500 Hz. It was originally released to support EEG-guided reconstruction of affect-contextualized memory through audiovisual generation.",
+  "methods_description": "EEG was recorded at 500 Hz with 23 channels, 19 of them standard scalp electrodes, during a baseline condition and an autobiographical memory-recall task. Source EDF files were converted to BrainVision float32 in microvolts without filtering, resampling, or rereferencing. Source EDF annotations were written to events.tsv files.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Joonwoo Kwon": {},
     "Heehwan Wang": {},
@@ -10,14 +15,34 @@
     "Yuewei Lin": {},
     "Jiook Cha": {}
   },
-  "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "autobiographical memory"
+    },
+    {
+      "term": "memory recall"
+    },
+    {
+      "term": "affect"
+    },
+    {
+      "term": "audiovisual generation"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "episodic memory"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm001606",
@@ -30,6 +55,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
   "sizes": [
     "113 MB (33 files)"
   ],
@@ -40,39 +70,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw EEG recordings from an affective autobiographical memory study, used for EEG-guided audiovisual reconstruction of affect-contextualized memories. The upstream release describes 10 participants, but this BIDS subset converts all EDF files from the pinned upstream release: 16 recordings from 9 participant labels (sub-07 has no EDF files in the pinned release), totalling about 0.72 hours. Each included participant has a baseline recording, and most also have an autobiographical memory-recall task recording (sub-04 and sub-05 have baseline only). Signals are stored unfiltered and unresampled as BrainVision float32 in µV, with source annotations in events.tsv.",
-  "methods_description": "Source EDF channels were decoded and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. Two conditions were recorded: a baseline recording and an autobiographical memory-recall task recording. Source EDF annotations were converted to events.tsv, and acquisition dates and source identity headers were not copied.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "autobiographical memory"
-    },
-    {
-      "term": "affect"
-    },
-    {
-      "term": "memory recall"
-    },
-    {
-      "term": "audiovisual generation"
-    },
-    {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
-    }
-  ],
-  "source_hash": "25ca1c0f929282bbfa79fa4f7f1dc812e3ec4e2fbf37e91843905a09dc8d7ee8"
+  "source_hash": "f92ce9605c04045bd4ee7e5274c8c11c5fe0e866e831d44a813caf7648aa4e55"
 }
