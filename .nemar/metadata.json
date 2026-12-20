@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
-  "description": "Raw EEG recordings from the EEG-AffectiveMemory release, collected during a baseline period and an autobiographical memory-recall task. The dataset has 16 BrainVision recordings from 9 participants, with 23 channels sampled at 500 Hz. It was originally released to support EEG-guided reconstruction of affect-contextualized memory through audiovisual generation.",
-  "methods_description": "EEG was recorded at 500 Hz with 23 channels, 19 of them standard scalp electrodes, during a baseline condition and an autobiographical memory-recall task. Source EDF files were converted to BrainVision float32 in microvolts without filtering, resampling, or rereferencing. Source EDF annotations were written to events.tsv files.",
+  "description": "Raw EEG recordings from the EEG-AffectiveMemory release accompanying work on reconstructing affect-contextualized autobiographical memories via EEG-guided audiovisual generation. This is a partial, EDF-only subset of the upstream release (pinned Hugging Face revision); the upstream .easy, .nedf, .info, preprocessed, and participant-authored materials are not included. The BIDS subset includes 16 BrainVision recordings from 9 participants, covering a resting baseline and an autobiographical memory-recall task, sampled at 500 Hz with 23 channels. Seven subjects have both tasks; sub-04 and sub-05 have baseline only, and sub-07 has no EDF files in the pinned release. Events are provided in events.tsv for 15 of 16 recordings (sub-02 task-baseline has none). Data were converted from EDF without filtering, resampling, or rereferencing.",
+  "methods_description": "EEG was recorded at 500 Hz with 23 channels during a baseline condition and an autobiographical memory-recall task. Source EDF signals were converted to BrainVision float32 in microvolts without filtering, resampling, or rereferencing, and EDF annotations were represented in events.tsv. All participants gave written informed consent, and the procedures were approved by the Seoul National University IRB.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,18 +29,26 @@
       "term": "affect"
     },
     {
-      "term": "audiovisual generation"
-    },
-    {
       "term": "emotion"
     },
     {
-      "term": "episodic memory"
+      "term": "baseline"
     },
     {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "audiovisual generation"
+    },
+    {
+      "term": "Memory, Episodic",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -70,5 +78,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "f92ce9605c04045bd4ee7e5274c8c11c5fe0e866e831d44a813caf7648aa4e55"
+  "source_hash": "2ee397650bd67a076fc5f4bca1acbecac07a9ed0c60dd636f9f3a1c5a4a2b2ad"
 }
