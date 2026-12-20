@@ -22,6 +22,9 @@
     "https://arxiv.org/abs/2412.05296",
     "https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d"
   ],
-  "Version": "1.0.0",
-  "HowToAcknowledge": "Please cite Kwon et al. (2025), Revisiting Your Memory: Reconstruction of Affect-Contextualized Memory via EEG-guided Audiovisual Generation."
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite Kwon et al. (2025), Revisiting Your Memory: Reconstruction of Affect-Contextualized Memory via EEG-guided Audiovisual Generation.",
+  "EthicsApprovals": [
+    "All participants provided written informed consent before the experiments. All procedures were approved by the Institutional Review Board of Seoul National University (Kwon et al., 2025, arXiv:2412.05296)."
+  ]
 }

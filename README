@@ -1,19 +1,71 @@
 # Revisiting Your Memory (EEG-AffectiveMemory dataset)
 
-Private-only BIDS raw EEG subset of the official EEG-AffectiveMemory release, pinned at https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. The upstream release states CC-BY-NC-4.0 and identifies 10 human participants.
+BIDS raw EEG subset of the EEG-AffectiveMemory release, pinned at https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. The upstream release states CC-BY-NC-4.0 and identifies 10 human participants.
+
+## Dataset at a glance
+
+- 9 subjects: `sub-01` to `sub-06`, `sub-08` to `sub-10`
+- 16 BrainVision recordings (`.vhdr`), with 0 session subdirectories
+- Sampling rate: 500 Hz
+- 23 channels per recording (all typed `EEG`, unit `uV`)
+- Total recording duration: 2580 s (0.716667 hours)
 
 ## Included scope
 
-This deposit converts every EDF file in the pinned release: 16 raw recordings from 9 participant labels. Header-measured duration is 0.716667 hours. Task key: `baseline` is the upstream `base` recording; `memoryrecall` is the upstream `task` autobiographical memory-recall recording.
+This deposit converts every EDF file in the pinned release: 16 raw recordings from 9 participant labels. Task key: `baseline` is the upstream `base` recording; `memoryrecall` is the upstream `task` autobiographical memory-recall recording. Seven subjects have both tasks; `sub-04` and `sub-05` have baseline only.
 
-The numerical channels were decoded from the source EDF and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. Source EDF annotations are represented in `events.tsv`; no acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
+The numerical channels were decoded from the source EDF and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. The 23 channel names are identical across all 16 recordings. Nineteen channels carry electrode-style names (for example `Cz`, `F7`, `O2`); `EXT`, `X`, `Y`, and `Z` are also typed `EEG` in `channels.tsv`. Source EDF annotations are represented in `events.tsv` for 15 of the 16 recordings; `sub-02` `task-baseline` has no `events.tsv` in this deposit. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
 
 ## Omitted scope
 
 The upstream `.easy`, `.nedf`, `.info`, preprocessed EEGLAB, normalized CSV, decoded matrices, participant-authored memory text, sketches/images, spreadsheet, and repository illustrations are not included. This prevents inclusion of redundant derivatives, unread native formats, or potentially identifying autobiographical material. The source describes 10 participants, but `sub-07` has no EDF files in the pinned release; `sub-04` and `sub-05` have baseline EDF only. Those labels/recordings are therefore outside this EDF-only subset. No participant crosswalk or demographics were added.
 
+## Directory layout
+
+```
+.bidsignore
+.gitignore
+.nemar/
+  metadata.json
+CHANGES
+LICENSE
+README
+dataset_description.json
+participants.json
+participants.tsv
+sub-01/
+  sub-01_scans.tsv
+  eeg/
+    sub-01_task-baseline_channels.tsv
+    sub-01_task-baseline_eeg.eeg
+    sub-01_task-baseline_eeg.json
+    sub-01_task-baseline_eeg.vhdr
+    sub-01_task-baseline_eeg.vmrk
+    sub-01_task-baseline_events.json
+    sub-01_task-baseline_events.tsv
+    sub-01_task-memoryrecall_channels.tsv
+    sub-01_task-memoryrecall_eeg.eeg
+    sub-01_task-memoryrecall_eeg.json
+    sub-01_task-memoryrecall_eeg.vhdr
+    sub-01_task-memoryrecall_eeg.vmrk
+    sub-01_task-memoryrecall_events.json
+    sub-01_task-memoryrecall_events.tsv
+sub-02/ ... sub-03/ ... sub-06/ ... sub-08/ ... sub-09/ ... sub-10/
+  (same layout as sub-01; `sub-02` has no baseline `events.tsv`)
+sub-04/
+  sub-04_scans.tsv
+  eeg/   (baseline recording only, same file pattern as sub-01 baseline)
+sub-05/
+  sub-05_scans.tsv
+  eeg/   (baseline recording only, same file pattern as sub-01 baseline)
+```
+
+Each `sub-XX/` folder has a `sub-XX_scans.tsv` at its root, listing that subject's `.vhdr` files under `eeg/`. There are no `derivatives/`, `sourcedata/`, or `code/` directories. `participants.tsv` lists the 9 participant labels, and `participants.json` describes its one column.
+
 ## Source, licence, and ethics
 
-Source: https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. Dataset authors: Joonwoo Kwon, Heehwan Wang, Jinwoo Lee, Sooyoung Kim, Shinjae Yoo, Yuewei Lin, Jiook Cha. The release cites Kwon et al. (2025), *Revisiting Your Memory: Reconstruction of Affect-Contextualized Memory via EEG-guided Audiovisual Generation*.
+Source: https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. Dataset authors: Joonwoo Kwon, Heehwan Wang, Jinwoo Lee, Sooyoung Kim, Shinjae Yoo, Yuewei Lin, Jiook Cha. The release cites Kwon et al. (2025), *Revisiting Your Memory: Reconstruction of Affect-Contextualized Memory via EEG-guided Audiovisual Generation*, arXiv:2412.05296.
 
-Licence: CC-BY-NC-4.0. This NEMAR copy is private-only because the licence is non-commercial. No ethics approval statement was copied into this deposit; `EthicsApprovals` is absent.
+Licence: CC-BY-NC-4.0. The official licence text is in `LICENSE`.
+
+Ethics: the companion paper (Kwon et al., 2025, arXiv:2412.05296, Methods / Participants) states: "All participants provided written informed consent before the experiments. All procedures were approved by the Institutional Review Board of Seoul National University." This statement is recorded in `dataset_description.json` as `EthicsApprovals`.

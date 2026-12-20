@@ -1,2 +1,5 @@
-1.0.0 2026-12-13
-- Raw-EDF-only BIDS conversion of pinned Hugging Face revision ad9dd4e72bca91773894938e7ff37e7a79c79a1d.
+1.0.1	2026-12-20
+	- Added verified Seoul National University IRB approval and informed consent statement from Kwon et al. (2025, arXiv:2412.05296) to dataset_description.json EthicsApprovals and README, wrote official CC-BY-NC-4.0 LICENSE, documented exact channel count (23), sampling rate (500 Hz), and directory layout, and bumped Version to 1.0.1.
+
+1.0.0	2026-12-13
+	- Raw-EDF-only BIDS conversion of pinned Hugging Face revision ad9dd4e72bca91773894938e7ff37e7a79c79a1d.
