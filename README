@@ -60,7 +60,7 @@ sub-05/
   eeg/   (baseline recording only, same file pattern as sub-01 baseline)
 ```
 
-Each `sub-XX/` folder has a `sub-XX_scans.tsv` at its root, listing that subject's `.vhdr` files under `eeg/`. There are no `derivatives/`, `sourcedata/`, or `code/` directories. `participants.tsv` lists the 9 participant labels, and `participants.json` describes its one column.
+Each `sub-XX/` folder has a `sub-XX_scans.tsv` at its root, listing that subject's `.vhdr` files under `eeg/`. There are no `derivatives`, `sourcedata`, or `code` directories. `participants.tsv` lists the 9 participant labels, and `participants.json` describes its one column.
 
 ## Source, licence, and ethics
 
