@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
-  "description": "Raw EEG recordings from participants performing a baseline recording and an autobiographical memory-recall task, collected with a 19-channel Neuroelectrics Enobio 20 system at 500 Hz. The BIDS subset covers 16 recordings from 9 participants, with accelerometer and external-input channels. Seven participants have both tasks; sub-04 and sub-05 have baseline recordings only, and sub-02 baseline has no events.tsv. It accompanies work on reconstructing affect-contextualized memory through EEG-guided audiovisual generation.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 20 system at 500 Hz, with 19 scalp EEG channels, one external input channel, and 3 accelerometer axes. Participants completed a baseline recording and an autobiographical memory-recall task. Source EDF files were converted to BrainVision binary float32 (µV) without filtering, resampling, or rereferencing. EDF annotations were written to events.tsv.",
+  "description": "Raw EEG recordings from nine participants (a subset of the 10-participant EEG-AffectiveMemory release; sub-07 has no EDF files, and sub-04 and sub-05 have baseline recordings only) performing a baseline recording and an autobiographical memory-recall task, collected to study affect-contextualized memory. Data were acquired with a Neuroelectrics Enobio 20 system (19 scalp EEG channels, an external input channel and 3 accelerometer axes) at 500 Hz. Event markers encode positive and negative affect keypresses and task start and finish. The data are provided in BIDS format as BrainVision files, converted from the source EDF without filtering or resampling.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 20 amplifier at 500 Hz with 19 scalp EEG channels, an external input channel, and 3 accelerometer axes. Participants completed a baseline recording and an autobiographical memory-recall task, with keypress triggers marking positive and negative affect. Source EDF data were converted to BrainVision float32 in µV without filtering, resampling, or rereferencing.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,16 @@
       "term": "autobiographical memory"
     },
     {
+      "term": "affect"
+    },
+    {
       "term": "memory recall"
     },
     {
-      "term": "affect"
+      "term": "affective memory"
+    },
+    {
+      "term": "emotion"
     },
     {
       "term": "Memory",
@@ -57,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "113 MB (48 files)"
+    "113 MB (49 files)"
   ],
   "formats": [
     ".eeg",
@@ -66,5 +72,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "568b8c9090d77b1cc4e89b8bcefd65e7638968d17295846859f27f0859281b50"
+  "source_hash": "22017f699dba55152424b83473666223723dd6fc84a7d295db9fa868ca2d854c"
 }
