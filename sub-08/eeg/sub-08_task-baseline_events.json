@@ -8,10 +8,22 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Original EDF annotation text; meaning not documented upstream"
+    "Description": "EDF annotation text. Code names come from the trigger table in the upstream .info files; keypress meaning from Kwon et al. (2025).",
+    "Levels": {
+      "Trigger#1": "POS (keypress: positive affect)",
+      "Trigger#3": "NEG (keypress: negative affect)",
+      "Trigger#7": "START",
+      "Trigger#9": "FINISH"
+    }
   },
   "value": {
-    "Description": "Original EDF annotation text"
+    "Description": "EDF annotation text. Code names come from the trigger table in the upstream .info files; keypress meaning from Kwon et al. (2025).",
+    "Levels": {
+      "Trigger#1": "POS (keypress: positive affect)",
+      "Trigger#3": "NEG (keypress: negative affect)",
+      "Trigger#7": "START",
+      "Trigger#9": "FINISH"
+    }
   },
   "sample": {
     "Description": "Zero-based sample at event onset"
