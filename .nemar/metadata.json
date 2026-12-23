@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
-  "description": "Raw EEG recordings from the EEG-AffectiveMemory release accompanying work on reconstructing affect-contextualized autobiographical memories via EEG-guided audiovisual generation. This is a partial, EDF-only subset of the upstream release (pinned Hugging Face revision); the upstream .easy, .nedf, .info, preprocessed, and participant-authored materials are not included. The BIDS subset includes 16 BrainVision recordings from 9 participants, covering a resting baseline and an autobiographical memory-recall task, sampled at 500 Hz with 23 channels. Seven subjects have both tasks; sub-04 and sub-05 have baseline only, and sub-07 has no EDF files in the pinned release. Events are provided in events.tsv for 15 of 16 recordings (sub-02 task-baseline has none). Data were converted from EDF without filtering, resampling, or rereferencing.",
-  "methods_description": "EEG was recorded at 500 Hz with 23 channels during a baseline condition and an autobiographical memory-recall task. Source EDF signals were converted to BrainVision float32 in microvolts without filtering, resampling, or rereferencing, and EDF annotations were represented in events.tsv. All participants gave written informed consent, and the procedures were approved by the Seoul National University IRB.",
+  "description": "Raw EEG recordings from participants performing a baseline recording and an autobiographical memory-recall task, collected with a 19-channel Neuroelectrics Enobio 20 system at 500 Hz. The BIDS subset covers 16 recordings from 9 participants, with accelerometer and external-input channels. Seven participants have both tasks; sub-04 and sub-05 have baseline recordings only, and sub-02 baseline has no events.tsv. It accompanies work on reconstructing affect-contextualized memory through EEG-guided audiovisual generation.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 20 system at 500 Hz, with 19 scalp EEG channels, one external input channel, and 3 accelerometer axes. Participants completed a baseline recording and an autobiographical memory-recall task. Source EDF files were converted to BrainVision binary float32 (µV) without filtering, resampling, or rereferencing. EDF annotations were written to events.tsv.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,26 +29,14 @@
       "term": "affect"
     },
     {
-      "term": "emotion"
-    },
-    {
-      "term": "baseline"
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     },
     {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "audiovisual generation"
-    },
-    {
-      "term": "Memory, Episodic",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -69,7 +57,7 @@
     "eeg"
   ],
   "sizes": [
-    "113 MB (33 files)"
+    "113 MB (48 files)"
   ],
   "formats": [
     ".eeg",
@@ -78,5 +66,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "2ee397650bd67a076fc5f4bca1acbecac07a9ed0c60dd636f9f3a1c5a4a2b2ad"
+  "source_hash": "568b8c9090d77b1cc4e89b8bcefd65e7638968d17295846859f27f0859281b50"
 }
