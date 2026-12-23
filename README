@@ -7,14 +7,15 @@ BIDS raw EEG subset of the EEG-AffectiveMemory release, pinned at https://huggin
 - 9 subjects: `sub-01` to `sub-06`, `sub-08` to `sub-10`
 - 16 BrainVision recordings (`.vhdr`), with 0 session subdirectories
 - Sampling rate: 500 Hz
-- 23 channels per recording (all typed `EEG`, unit `uV`)
+- 23 channels per recording: 19 scalp `EEG` (uV), `EXT` (`MISC`, uV) and 3 accelerometer axes `X`, `Y`, `Z` (`MISC`, mm/s^2)
+- System: Neuroelectrics Enobio 20; 60 Hz mains (upstream `.info` files)
 - Total recording duration: 2580 s (0.716667 hours)
 
 ## Included scope
 
 This deposit converts every EDF file in the pinned release: 16 raw recordings from 9 participant labels. Task key: `baseline` is the upstream `base` recording; `memoryrecall` is the upstream `task` autobiographical memory-recall recording. Seven subjects have both tasks; `sub-04` and `sub-05` have baseline only.
 
-The numerical channels were decoded from the source EDF and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. The 23 channel names are identical across all 16 recordings. Nineteen channels carry electrode-style names (for example `Cz`, `F7`, `O2`); `EXT`, `X`, `Y`, and `Z` are also typed `EEG` in `channels.tsv`. Source EDF annotations are represented in `events.tsv` for 15 of the 16 recordings; `sub-02` `task-baseline` has no `events.tsv` in this deposit. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
+The numerical channels were decoded from the source EDF and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. The 23 channel names are identical across all 16 recordings. Nineteen channels are scalp EEG. `EXT` is the amplifier's external input. `X`, `Y`, `Z` are the accelerometer axes; the upstream `.info` files give a native accelerometer rate of 100 Hz, and the upstream EDF stores them at 500 Hz. Source EDF annotations are represented in `events.tsv` for 15 of the 16 recordings; `sub-02` `task-baseline` has no `events.tsv` in this deposit. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
 
 ## Omitted scope
 

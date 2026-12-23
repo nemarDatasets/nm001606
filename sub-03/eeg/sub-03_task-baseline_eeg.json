@@ -1,8 +1,8 @@
 {
   "TaskName": "baseline",
   "TaskDescription": "Resting baseline recording preceding the autobiographical memory task.",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "Neuroelectrics",
+  "PowerLineFrequency": 60,
   "SamplingFrequency": 500.0,
   "SoftwareFilters": "n/a",
   "HardwareFilters": "n/a",
@@ -11,10 +11,11 @@
   "EEGReference": "n/a",
   "EEGGround": "n/a",
   "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 23,
+  "EEGChannelCount": 19,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "Enobio 20"
 }

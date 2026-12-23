@@ -1,3 +1,7 @@
+1.0.2	2026-12-23
+	- Accelerometer axes X, Y, Z retyped from EEG/uV to MISC/mm/s^2 (BrainVision header resolution and unit corrected; binary samples unchanged); EXT typed MISC.
+	- EthicsApprovals now holds only the verbatim approval sentence; added amplifier and mains frequency.
+
 1.0.1	2026-12-20
 	- Added verified Seoul National University IRB approval and informed consent statement from Kwon et al. (2025, arXiv:2412.05296) to dataset_description.json EthicsApprovals and README, wrote official CC-BY-NC-4.0 LICENSE, documented exact channel count (23), sampling rate (500 Hz), and directory layout, and bumped Version to 1.0.1.
 
