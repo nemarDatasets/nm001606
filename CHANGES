@@ -1,3 +1,7 @@
+1.0.3	2026-12-25
+	- README: stated that the accelerometer values from the upstream EDF are uncalibrated, where EXT is constant, and the upstream 0.1 Hz high-pass; separate Source, Licence and Ethics sections.
+	- Added derivatives/neuralreport quality-control report.
+
 1.0.2	2026-12-23
 	- Accelerometer axes X, Y, Z retyped from EEG/uV to MISC/mm/s^2 (BrainVision header resolution and unit corrected; binary samples unchanged); EXT typed MISC.
 	- EthicsApprovals now holds only the verbatim approval sentence; added amplifier and mains frequency; documented event codes.
