@@ -1,3 +1,6 @@
+1.0.4	2026-12-26
+	- Clarified the source research-use and privacy instructions, EDF subset, channel units and ethics quotation in README.md. Corrected the MISCChannelCount field name in all EEG sidecars and refreshed NeuralReport.
+
 1.0.3	2026-12-25
 	- README: stated that the accelerometer values from the upstream EDF are uncalibrated, where EXT is constant, and the upstream 0.1 Hz high-pass; separate Source, Licence and Ethics sections.
 	- Added derivatives/neuralreport quality-control report.

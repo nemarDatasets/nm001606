@@ -15,11 +15,11 @@ BIDS raw EEG subset of the EEG-AffectiveMemory release, pinned at https://huggin
 
 This deposit converts every EDF file in the pinned release: 16 raw recordings from 9 participant labels. Task key: `baseline` is the upstream `base` recording; `memoryrecall` is the upstream `task` autobiographical memory-recall recording. Seven subjects have both tasks; `sub-04` and `sub-05` have baseline only.
 
-The numerical channels were decoded from the source EDF and written as BrainVision binary float32 in µV without filtering, resampling, or rereferencing. The 23 channel names are identical across all 16 recordings. Nineteen channels are scalp EEG. `EXT` is the amplifier's external input. `X`, `Y`, `Z` are the accelerometer axes; the upstream `.info` files give a native accelerometer rate of 100 Hz, and the upstream EDF stores them at 500 Hz. Their values are those of the upstream EDF, whose header labels them mm/s^2, but they are not calibrated: in the six recordings compared, the median of the dominant axis (Y) is about 1300 times smaller than in the matching upstream `.easy` file (about -7 against about -9000 mm/s^2). Use these axes for relative movement only. `EXT` is constant in 14 of the 16 recordings. The upstream EDF header lists a 0.1 Hz high-pass for the EEG channels; this conversion added no filter. Event codes (upstream `.info` trigger table): `Trigger#1` positive and `Trigger#3` negative affect keypress, `Trigger#7` start, `Trigger#9` finish. Source EDF annotations are represented in `events.tsv` for 15 of the 16 recordings; `sub-02` `task-baseline` has no `events.tsv` in this deposit. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
+The conversion stored the EDF samples as BrainVision float32 without additional filtering, resampling or rereferencing. The BrainVision headers specify µV for the 19 scalp channels and EXT, and mm/s^2 for the three motion axes. The acquisition reference is unspecified in the available documentation, so EEGReference is n/a. The 23 channel names are identical across all 16 recordings. Nineteen channels are scalp EEG. `EXT` is the amplifier's external input. `X`, `Y`, `Z` are the accelerometer axes; the upstream `.info` files give a native accelerometer rate of 100 Hz, and the upstream EDF stores them at 500 Hz. Their values are those of the upstream EDF, whose header labels them mm/s^2, but they are not calibrated: in the six recordings compared, the median of the dominant axis (Y) is about 1300 times smaller than in the matching upstream `.easy` file (about -7 against about -9000 mm/s^2). Use these axes for relative movement only. `EXT` is constant in 14 of the 16 recordings. The upstream EDF header lists a 0.1 Hz high-pass for the EEG channels; this conversion added no filter. Event codes (upstream `.info` trigger table): `Trigger#1` positive and `Trigger#3` negative affect keypress, `Trigger#7` start, `Trigger#9` finish. Source EDF annotations are represented in `events.tsv` for 15 of the 16 recordings; `sub-02` `task-baseline` has no `events.tsv` in this deposit. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
 
 ## Omitted scope
 
-The upstream `.easy`, `.nedf`, `.info`, preprocessed EEGLAB, normalized CSV, decoded matrices, participant-authored memory text, sketches/images, spreadsheet, and repository illustrations are not included. This prevents inclusion of redundant derivatives, unread native formats, or potentially identifying autobiographical material. The source describes 10 participants, but `sub-07` has no EDF files in the pinned release; `sub-04` and `sub-05` have baseline EDF only. Those labels/recordings are therefore outside this EDF-only subset. No participant crosswalk or demographics were added.
+The source lists 20 raw recording sets across 10 participants. Four sets lack an EDF file. The upstream `.easy`, `.nedf`, `.info`, preprocessed EEGLAB, normalized CSV, decoded matrices, participant-authored memory text, sketches/images, spreadsheet, and repository illustrations are not included. This prevents inclusion of redundant derivatives, unread native formats, or potentially identifying autobiographical material. The source describes 10 participants, but `sub-07` has no EDF files in the pinned release; `sub-04` and `sub-05` have baseline EDF only. Those labels/recordings are therefore outside this EDF-only subset. No participant crosswalk or demographics were added.
 
 ## Directory layout
 
@@ -31,7 +31,7 @@ The upstream `.easy`, `.nedf`, `.info`, preprocessed EEGLAB, normalized CSV, dec
   metadata.json
 CHANGES
 LICENSE
-README
+README.md
 dataset_description.json
 participants.json
 participants.tsv
@@ -76,8 +76,10 @@ Source: https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9
 
 ## Licence
 
-CC-BY-NC-4.0. The official licence text is in `LICENSE`.
+The dataset card lists CC-BY-NC-4.0 (see `LICENSE`) and includes the following instruction for human data.
+
+> Use them for research only and do not attempt to identify participants.
 
 ## Ethics
 
-The companion paper (Kwon et al., 2025, arXiv:2412.05296, Methods / Participants) states: "All participants provided written informed consent before the experiments. All procedures were approved by the Institutional Review Board of Seoul National University." This statement is recorded in `dataset_description.json` as `EthicsApprovals`.
+The companion paper (Kwon et al., 2025, arXiv:2412.05296, Section 3) states: "All participants provided written informed consent before the experiments. All procedures were approved by the Institutional Review Board of Seoul National University." The second sentence is recorded in `dataset_description.json` as `EthicsApprovals`.
