@@ -1,4 +1,5 @@
 1.0.5	2026-12-27
+	- Marked channel P8 bad in the sub-08 memoryrecall recording: it holds one constant value.
 	- Corrected event coverage in the catalog description. Documented trigger timing and the absence of BrainVision marker entries in README.md. Added the eyes-closed task instructions from Section 3.1 of Kwon et al. to the EEG sidecars.
 
 1.0.4	2026-12-26

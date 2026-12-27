@@ -4,7 +4,7 @@ P4	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
 Cz	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
 Pz	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
 P3	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
-P8	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
+P8	EEG	uV	0.1	250.0	n/a	500.0	bad	no signal: one constant value in the whole recording
 O1	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
 O2	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
 FC6	EEG	uV	0.1	250.0	n/a	500.0	good	n/a
