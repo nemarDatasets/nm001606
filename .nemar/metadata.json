@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
-  "description": "This raw EEG subset of EEG-AffectiveMemory includes all 16 source EDF recordings converted to BrainVision format. Nine of the ten participants have baseline recordings and seven also have autobiographical memory recall recordings. The 23 channels comprise 19 scalp EEG channels, one external input and three accelerometer axes. The recall event tables contain start, finish and affect keypress triggers. Eight baseline tables contain only a start trigger. The remaining baseline has no event table.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 20 system at 500 Hz. It has 19 scalp channels, an external input channel (EXT) and a 3-axis accelerometer (X, Y, Z). Participants completed a baseline recording and an autobiographical memory-recall task, and pressed keys to mark positive or negative affect. The source EDF files were converted to BrainVision float32 without additional filtering, resampling or rereferencing. The accelerometer axes are not calibrated (values differ from the upstream .easy files by a factor of about 1300) and should be used for relative movement only.",
+  "description": "A BIDS-formatted raw EEG subset of the EEG-AffectiveMemory release, supporting research on reconstructing affect-contextualized autobiographical memory. It contains 16 Neuroelectrics Enobio 20 recordings (19 scalp EEG channels plus external input and accelerometer axes, 500 Hz) from 9 participants. Recordings cover an eyes-closed baseline and an eyes-closed autobiographical memory-recall task with key-press annotations of positive, negative, or neutral affect.",
+  "methods_description": "EEG was recorded at 500 Hz with a Neuroelectrics Enobio 20 system (19 scalp channels, an external input channel, and 3 accelerometer axes). Participants completed an eyes-closed baseline rest recording and an eyes-closed autobiographical memory-recall task, holding key 1 for positive affect, key 3 for negative affect, or no key for neutral affect. Upstream EDF files were converted to BrainVision float32 without additional filtering, resampling, or rereferencing.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,9 +29,13 @@
       "term": "memory recall"
     },
     {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+      "term": "emotion"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "eyes closed"
     },
     {
       "term": "Electroencephalography",
@@ -39,14 +43,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    },
+    {
       "term": "Emotions",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "Memory, Episodic",
+      "term": "Mental Recall",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D056344"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008606"
     }
   ],
   "related_identifiers": [
@@ -78,5 +87,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "bd1a89a610604750efaca0667d39fe36900b22f930fad9d1b393bb7d616a4992"
+  "source_hash": "65fb21e53f80d51cbbe06a4200d74a4017d9bbf55ee4a0dfda93db1f6d2756d4"
 }
