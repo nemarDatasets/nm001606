@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Revisiting Your Memory: Human EEG during Resting Baseline and Autobiographical Recall (EEG-AffectiveMemory dataset)",
-  "description": "This dataset contains raw EEG recordings from 9 participants during eyes-closed resting baseline and eyes-closed autobiographical memory recall. Recordings were made with a 19-channel Neuroelectrics Enobio 20 system at 500 Hz, with an external-input channel and three accelerometer channels. The accelerometer channels are uncalibrated and should be used for relative movement only. During recall, participants used key presses to mark positive, negative, or neutral affect. Seven subjects have both tasks, while sub-04 and sub-05 have baseline recordings only. The data are a BIDS conversion of the EEG-AffectiveMemory release, which supports research on reconstructing affect-contextualized memory from EEG.",
-  "methods_description": "EEG was recorded at 500 Hz with a Neuroelectrics Enobio 20 (19 scalp channels, an external input channel, and 3 accelerometer axes). Participants completed an eyes-closed resting baseline and an eyes-closed autobiographical recall task. During recall they held key 1 for positive affect, key 3 for negative affect, or no key for neutral affect. Upstream EDF files were converted to BrainVision float32 without additional filtering, resampling, or rereferencing.",
+  "description": "This dataset provides 16 raw 19-channel scalp EEG recordings from 9 participants, collected during eyes-closed resting baseline and eyes-closed autobiographical memory recall. During recall, participants indicated positive, negative, or neutral affect with key presses. Data were recorded with a Neuroelectrics Enobio 20 at 500 Hz and converted to BIDS BrainVision format. This is an EDF-only subset of the upstream EEG-AffectiveMemory release (Hugging Face), which lists 10 participants. The data support research on affect-contextualized memory and EEG-guided reconstruction.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 20 system at 500 Hz (19 scalp channels, an external input channel, and 3 accelerometer axes). Participants completed an eyes-closed resting baseline and an eyes-closed autobiographical recall task, holding keys to mark positive or negative affect. Original EDF samples were stored as BrainVision float32 without additional filtering, resampling, or rereferencing. The accelerometer channels (X, Y, Z) are not calibrated and should be used for relative movement only.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,14 +31,6 @@
       "subject_scheme": "MeSH"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Mental Recall",
-      "subject_scheme": "MeSH"
-    },
-    {
       "term": "resting state"
     },
     {
@@ -48,7 +40,16 @@
       "term": "emotion"
     },
     {
-      "term": "accelerometer"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Mental Recall",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -69,7 +70,7 @@
     "eeg"
   ],
   "sizes": [
-    "113 MB (49 files)"
+    "113 MB (17 files)"
   ],
   "formats": [
     ".eeg",
@@ -80,5 +81,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "97cae2845d2bc5992f280e8752f41cd146202a44acae5f8d00b586fde76d88ae"
+  "source_hash": "2c391228828c921e7a6f5451104eb6919b77d27c6035cbc255db89b3005823fe"
 }
