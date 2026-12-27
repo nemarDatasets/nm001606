@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001606-blue)](https://doi.org/10.82901/nemar.nm001606)
+
 # Revisiting Your Memory: Human EEG during Resting Baseline and Autobiographical Recall (EEG-AffectiveMemory dataset)
 
 BIDS raw EEG subset of the EEG-AffectiveMemory release, pinned at https://huggingface.co/datasets/kwonjoon/Revisiting-Your-Memory/tree/ad9dd4e72bca91773894938e7ff37e7a79c79a1d. The upstream release states CC-BY-NC-4.0 and identifies 10 human participants.
