@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "Revisiting Your Memory (EEG-AffectiveMemory dataset)",
-  "description": "A BIDS-formatted raw EEG subset of the EEG-AffectiveMemory release, supporting research on reconstructing affect-contextualized autobiographical memory. It contains 16 Neuroelectrics Enobio 20 recordings (19 scalp EEG channels plus external input and accelerometer axes, 500 Hz) from 9 participants. There are nine eyes-closed baseline recordings and seven eyes-closed autobiographical recall recordings. The recall event tables contain start and finish triggers and positive and negative keypresses. Neutral affect has no trigger. Eight baseline tables contain only a start trigger and one baseline has no event table.",
-  "methods_description": "EEG was recorded at 500 Hz with a Neuroelectrics Enobio 20 system (19 scalp channels, an external input channel, and 3 accelerometer axes). Participants completed an eyes-closed baseline rest recording and an eyes-closed autobiographical memory-recall task, holding key 1 for positive affect, key 3 for negative affect, or no key for neutral affect. Upstream EDF files were converted to BrainVision float32 without additional filtering, resampling, or rereferencing.",
+  "title": "Revisiting Your Memory: Human EEG during Resting Baseline and Autobiographical Recall (EEG-AffectiveMemory dataset)",
+  "description": "Raw EEG recordings from 9 participants collected during eyes-closed resting baseline and eyes-closed autobiographical memory recall, with affect (positive, negative, neutral) indicated by key presses. Seven participants have both baseline and recall recordings; two participants (sub-04 and sub-05) have baseline recordings only. Data were recorded at 500 Hz with a 19-channel Neuroelectrics Enobio 20 system plus an external input (EXT) and accelerometer axes. The EXT channel is constant in most recordings, and the accelerometer axes are uncalibrated, so they should be used for relative movement only. The dataset is a BIDS conversion of the EEG-AffectiveMemory release supporting EEG-guided reconstruction of affect-contextualized memory.",
+  "methods_description": "Neuroelectrics Enobio 20 recordings (19 scalp EEG channels, an external input channel, and 3 accelerometer axes) at 500 Hz. Participants completed an eyes-closed resting baseline and an eyes-closed autobiographical recall task, holding key 1 for positive affect, key 3 for negative affect, or neither key for neutral affect. Upstream EDF samples were stored as BrainVision float32 without additional filtering, resampling, or rereferencing.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,16 +26,13 @@
       "term": "affect"
     },
     {
-      "term": "memory recall"
-    },
-    {
       "term": "emotion"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "eyes closed"
+      "term": "memory recall"
     },
     {
       "term": "Electroencephalography",
@@ -87,5 +84,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "65fb21e53f80d51cbbe06a4200d74a4017d9bbf55ee4a0dfda93db1f6d2756d4"
+  "source_hash": "c7e6ee8d67d7578fd856c89ea73b42ca052731b0c866fde5ce0618326e1044a7"
 }
