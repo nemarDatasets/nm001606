@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Revisiting Your Memory: Human EEG during Resting Baseline and Autobiographical Recall (EEG-AffectiveMemory dataset)",
-  "description": "Raw EEG recordings from 9 participants collected during eyes-closed resting baseline and eyes-closed autobiographical memory recall, with affect (positive, negative, neutral) indicated by key presses. Seven participants have both baseline and recall recordings; two participants (sub-04 and sub-05) have baseline recordings only. Data were recorded at 500 Hz with a 19-channel Neuroelectrics Enobio 20 system plus an external input (EXT) and accelerometer axes. The EXT channel is constant in most recordings, and the accelerometer axes are uncalibrated, so they should be used for relative movement only. The dataset is a BIDS conversion of the EEG-AffectiveMemory release supporting EEG-guided reconstruction of affect-contextualized memory.",
-  "methods_description": "Neuroelectrics Enobio 20 recordings (19 scalp EEG channels, an external input channel, and 3 accelerometer axes) at 500 Hz. Participants completed an eyes-closed resting baseline and an eyes-closed autobiographical recall task, holding key 1 for positive affect, key 3 for negative affect, or neither key for neutral affect. Upstream EDF samples were stored as BrainVision float32 without additional filtering, resampling, or rereferencing.",
+  "description": "This dataset contains raw EEG recordings from 9 participants during eyes-closed resting baseline and eyes-closed autobiographical memory recall. Recordings were made with a 19-channel Neuroelectrics Enobio 20 system at 500 Hz, with an external-input channel and three accelerometer channels. The accelerometer channels are uncalibrated and should be used for relative movement only. During recall, participants used key presses to mark positive, negative, or neutral affect. Seven subjects have both tasks, while sub-04 and sub-05 have baseline recordings only. The data are a BIDS conversion of the EEG-AffectiveMemory release, which supports research on reconstructing affect-contextualized memory from EEG.",
+  "methods_description": "EEG was recorded at 500 Hz with a Neuroelectrics Enobio 20 (19 scalp channels, an external input channel, and 3 accelerometer axes). Participants completed an eyes-closed resting baseline and an eyes-closed autobiographical recall task. During recall they held key 1 for positive affect, key 3 for negative affect, or no key for neutral affect. Upstream EDF files were converted to BrainVision float32 without additional filtering, resampling, or rereferencing.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,20 @@
       "term": "autobiographical memory"
     },
     {
-      "term": "affect"
+      "term": "Memory",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "emotion"
+      "term": "Affect",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Mental Recall",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "resting state"
@@ -35,24 +45,10 @@
       "term": "memory recall"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "emotion"
     },
     {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
-    },
-    {
-      "term": "Mental Recall",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008606"
+      "term": "accelerometer"
     }
   ],
   "related_identifiers": [
@@ -84,5 +80,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "c7e6ee8d67d7578fd856c89ea73b42ca052731b0c866fde5ce0618326e1044a7"
+  "source_hash": "97cae2845d2bc5992f280e8752f41cd146202a44acae5f8d00b586fde76d88ae"
 }
