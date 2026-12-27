@@ -1,3 +1,6 @@
+1.0.5	2026-12-27
+	- Corrected event coverage in the catalog description. Documented trigger timing and the absence of BrainVision marker entries in README.md. Added the eyes-closed task instructions from Section 3.1 of Kwon et al. to the EEG sidecars.
+
 1.0.4	2026-12-26
 	- Clarified the source research-use and privacy instructions, EDF subset, channel units and ethics quotation in README.md. Corrected the MISCChannelCount field name in all EEG sidecars and refreshed NeuralReport.
 

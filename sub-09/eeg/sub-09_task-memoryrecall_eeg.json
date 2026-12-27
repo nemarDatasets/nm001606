@@ -1,6 +1,6 @@
 {
   "TaskName": "memoryrecall",
-  "TaskDescription": "Autobiographical memory-recall EEG recording.",
+  "TaskDescription": "Participants recalled an autobiographical memory with their eyes closed. They held key 1 for positive affect, key 3 for negative affect and neither key for neutral affect.",
   "Manufacturer": "Neuroelectrics",
   "PowerLineFrequency": 60,
   "SamplingFrequency": 500.0,

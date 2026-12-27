@@ -1,6 +1,6 @@
 {
   "TaskName": "baseline",
-  "TaskDescription": "Resting baseline recording preceding the autobiographical memory task.",
+  "TaskDescription": "Eyes-closed resting EEG for signal quality calibration before the memory task.",
   "Manufacturer": "Neuroelectrics",
   "PowerLineFrequency": 60,
   "SamplingFrequency": 500.0,

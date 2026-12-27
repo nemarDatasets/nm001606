@@ -15,7 +15,16 @@ BIDS raw EEG subset of the EEG-AffectiveMemory release, pinned at https://huggin
 
 This deposit converts every EDF file in the pinned release: 16 raw recordings from 9 participant labels. Task key: `baseline` is the upstream `base` recording; `memoryrecall` is the upstream `task` autobiographical memory-recall recording. Seven subjects have both tasks; `sub-04` and `sub-05` have baseline only.
 
-The conversion stored the EDF samples as BrainVision float32 without additional filtering, resampling or rereferencing. The BrainVision headers specify µV for the 19 scalp channels and EXT, and mm/s^2 for the three motion axes. The acquisition reference is unspecified in the available documentation, so EEGReference is n/a. The 23 channel names are identical across all 16 recordings. Nineteen channels are scalp EEG. `EXT` is the amplifier's external input. `X`, `Y`, `Z` are the accelerometer axes; the upstream `.info` files give a native accelerometer rate of 100 Hz, and the upstream EDF stores them at 500 Hz. Their values are those of the upstream EDF, whose header labels them mm/s^2, but they are not calibrated: in the six recordings compared, the median of the dominant axis (Y) is about 1300 times smaller than in the matching upstream `.easy` file (about -7 against about -9000 mm/s^2). Use these axes for relative movement only. `EXT` is constant in 14 of the 16 recordings. The upstream EDF header lists a 0.1 Hz high-pass for the EEG channels; this conversion added no filter. Event codes (upstream `.info` trigger table): `Trigger#1` positive and `Trigger#3` negative affect keypress, `Trigger#7` start, `Trigger#9` finish. Source EDF annotations are represented in `events.tsv` for 15 of the 16 recordings; `sub-02` `task-baseline` has no `events.tsv` in this deposit. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
+The conversion stored the EDF samples as BrainVision float32 without additional filtering, resampling or rereferencing. The BrainVision headers specify µV for the 19 scalp channels and EXT, and mm/s^2 for the three motion axes. The acquisition reference is unspecified in the available documentation, so EEGReference is n/a. The 23 channel names are identical across all 16 recordings. Nineteen channels are scalp EEG. `EXT` is the amplifier's external input. `X`, `Y`, `Z` are the accelerometer axes; the upstream `.info` files give a native accelerometer rate of 100 Hz, and the upstream EDF stores them at 500 Hz. Their values are those of the upstream EDF, whose header labels them mm/s^2, but they are not calibrated: in the six recordings compared, the median of the dominant axis (Y) is about 1300 times smaller than in the matching upstream `.easy` file (about -7 against about -9000 mm/s^2). Use these axes for relative movement only. `EXT` is constant in 14 of the 16 recordings. The upstream EDF header lists a 0.1 Hz high-pass for the EEG channels; this conversion added no filter. No acquisition date or source EDF identity header was copied. All 16 deposited BrainVision signal files have distinct SHA-256 checksums.
+
+## Tasks and events
+
+Kwon et al. (Section 3.1) describe eyes-closed rest for signal quality calibration and eyes-closed autobiographical recall. During recall, participants held key 1 for positive affect, key 3 for negative affect and neither key for neutral affect.
+
+Read the event annotations from the BIDS `*_events.tsv` files. The BrainVision `.vmrk` files contain no marker entries. The upstream trigger table defines `Trigger#7` as start and `Trigger#9` as finish. These triggers occur inside the recording and do not mark the first and last samples.
+
+- All seven recall tables contain both triggers and include affect events coded as `Trigger#1` (positive) or `Trigger#3` (negative). The rows record individual triggers with zero duration. They do not specify how long a key was held.
+- Eight baseline tables contain only a start trigger. The other baseline (`sub-02`) has no event table or event sidecar.
 
 ## Omitted scope
 
@@ -59,7 +68,7 @@ sub-01/
     sub-01_task-memoryrecall_events.json
     sub-01_task-memoryrecall_events.tsv
 sub-02/ ... sub-03/ ... sub-06/ ... sub-08/ ... sub-09/ ... sub-10/
-  (same layout as sub-01; `sub-02` has no baseline `events.tsv`)
+  (same layout as sub-01 except for the two absent baseline event files for sub-02)
 sub-04/
   sub-04_scans.tsv
   eeg/   (baseline recording only, same file pattern as sub-01 baseline)
